@@ -1,0 +1,50 @@
+[
+  {
+    "lessonNumber": 7,
+    "subject": "Tworzenie aplikacji mobilnych",
+    "className": "5D",
+    "time": "13:35-14:20",
+    "day": "Poniedziałek",
+    "room": "50"
+  },
+  {
+    "lessonNumber": 6,
+    "subject": "Tworzenie aplikacji mobilnych",
+    "className": "5D",
+    "time": "12:35-13:20",
+    "day": "Poniedziałek",
+    "room": "50"
+  },
+  {
+    "lessonNumber": 4,
+    "subject": "Tworzenie aplikacji desktopowych",
+    "className": "5D",
+    "time": "10:40-11:25",
+    "day": "Wtorek",
+    "room": "51"
+  },
+  {
+    "lessonNumber": 5,
+    "subject": "Tworzenie aplikacji desktopowych",
+    "className": "5D",
+    "time": "11:40-12:25",
+    "day": "Wtorek",
+    "room": "51"
+  },
+  {
+    "lessonNumber": 4,
+    "subject": "Tworzenie aplikacji desktopowych",
+    "className": "5D",
+    "time": "10:40-11:25",
+    "day": "Piątek",
+    "room": "51"
+  },
+  {
+    "lessonNumber": 7,
+    "subject": "Tworzenie aplikacji mobilnych",
+    "className": "5D",
+    "time": "13:35-14:20",
+    "day": "Piątek",
+    "room": "51"
+  }
+] 
